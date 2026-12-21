@@ -23,6 +23,7 @@ const navigationLeft = [
   { name: "Committees", href: "", current: false,
      subItems: [
       { name: "Organising Heads", href: "/688594be959ec9c788f1011b" },
+      { name: "Section Oversight Committee", href: "/section-oversight-committee" },
       { name: "International Advisory Committee", href: "/68859585959ec9c788f10130" },
       { name: "National Advisory Committee", href: "/688595ab959ec9c788f1018d" },
       { name: "Technical Committee", href: "/6885960c959ec9c788f1036f" },
