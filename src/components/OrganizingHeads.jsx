@@ -35,14 +35,14 @@ const OrganizingHeads = () => {
       position: "Director, NIT Jalandhar & Faculty Advisor, IEEE Student Branch NIT Jalandhar",
       image: "director.jpg",
     },
+    {
+      name: "Prof. (Dr.) Anish Sachdeva",
+      position: "Registrar, NIT Jalandhar",
+      image: "anishsachdeva.jpg",
+    },
   ];
 
   const coPatrons = [
-    {
-      name: "Prof. Ajay Bansal",
-      position: "Registrar (I/C), NIT Jalandhar",
-      image: "ajaybansal.jpg",
-    },
     //{
      // name: "Prof. Subrata Mukhopadhyay",
     //  position: "Adjunct Professor, NSUT",
