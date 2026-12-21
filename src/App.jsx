@@ -5,6 +5,7 @@ import './App.css'
 
 import CommonTemplate from "./pages/CommonTemplate";
 import RegistrationFee from "./pages/Registration/RegistrationFee";
+import SectionOversightCommittee from "./pages/Committee/SectionOversightCommittee";
 
 function App() {
    const confid="6884bd85959ec9c788efbba3";
@@ -21,6 +22,7 @@ function App() {
         {/* <Route path="commontemplate" element={<IntCommittee />} /> */}
         {/* Registration fees are kept here, from the EAIC 2027 flyer, rather than in the conference module */}
         <Route path="/6885a873959ec9c788f12867" element={<RegistrationFee />} />
+        <Route path="/section-oversight-committee" element={<SectionOversightCommittee />} />
         <Route path="/:templateid" element={<CommonTemplate confid={confid} />} />
 
 
